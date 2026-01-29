@@ -1,0 +1,32 @@
+.gemological-section {
+  padding: 100px 0;
+  background: linear-gradient(135deg, #f8f8f8 0%, #ffffff 100%);
+  text-align: center;
+}
+
+.subsection-heading {
+  font-size: 28px;
+  font-weight: 300;
+  margin: 40px 0 25px;
+  color: var(--primary-color);
+  font-family: 'Georgia', serif;
+  position: relative;
+  padding-bottom: 15px;
+}
+
+.subsection-heading::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 2px;
+  background: var(--gradient-gold);
+}
+
+@media (max-width: 768px) {
+  .subsection-heading {
+    font-size: 22px;
+  }
+}

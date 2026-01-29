@@ -1,0 +1,133 @@
+.gemstone-categories {
+  padding: 100px 0;
+  background: var(--white);
+  position: relative;
+}
+
+.gemstone-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.gemstone-item {
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.gemstone-image {
+  width: 100%;
+  height: 180px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+}
+
+.gemstone-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.gemstone-item:hover .gemstone-image img {
+  transform: scale(1.15);
+}
+
+.gemstone-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.2) 0%, rgba(201, 169, 97, 0.2) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.gemstone-item:hover .gemstone-overlay {
+  opacity: 1;
+}
+
+.gemstone-overlay i {
+  font-size: 48px;
+  color: var(--white);
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+  animation: sparkle 2s infinite;
+}
+
+@keyframes sparkle {
+  0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.8; }
+  50% { transform: scale(1.2) rotate(180deg); opacity: 1; }
+}
+
+.gemstone-item h3 {
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--text-color);
+  transition: color 0.3s ease;
+  letter-spacing: 0.5px;
+}
+
+.gemstone-item:hover h3 {
+  color: var(--secondary-color);
+}
+
+.certification-text {
+  text-align: center;
+  font-size: 15px;
+  color: var(--light-text);
+  margin-bottom: 25px;
+  font-style: italic;
+}
+
+.read-more-link {
+  display: block;
+  text-align: center;
+  color: var(--secondary-color);
+  text-decoration: none;
+  font-size: 14px;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  position: relative;
+  padding: 10px 0;
+}
+
+.read-more-link::after {
+  content: '→';
+  margin-left: 10px;
+  transition: transform 0.3s ease;
+  display: inline-block;
+}
+
+.read-more-link:hover::after {
+  transform: translateX(5px);
+}
+
+@media (max-width: 768px) {
+  .gemstone-grid {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 20px;
+  }
+  
+  .gemstone-image {
+    height: 140px;
+  }
+}
+
+@media (max-width: 480px) {
+  .gemstone-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

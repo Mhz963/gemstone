@@ -1,0 +1,142 @@
+/* Responsive Design */
+
+@media (max-width: 1024px) {
+    .dropdown-menu {
+        min-width: 600px;
+    }
+    
+    .footer-content {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .design-tools-section .container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .closed-notice .container {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .notice-links {
+        gap: 15px;
+    }
+    
+    .top-bar-left {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .top-bar .container {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    
+    .header-content {
+        flex-wrap: wrap;
+    }
+    
+    .main-nav {
+        order: 3;
+        width: 100%;
+        margin: 20px 0 0;
+        display: none;
+    }
+    
+    .main-nav.active {
+        display: block;
+    }
+    
+    .nav-menu {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    .nav-menu > li {
+        border-bottom: 1px solid var(--border-color);
+    }
+    
+    .nav-menu > li > a {
+        padding: 15px;
+    }
+    
+    .dropdown-menu {
+        position: static;
+        min-width: 100%;
+        box-shadow: none;
+        padding: 15px;
+        background-color: var(--light-bg);
+    }
+    
+    .mobile-menu-toggle {
+        display: block;
+    }
+    
+    .header-actions {
+        gap: 15px;
+    }
+    
+    .hero-section h1 {
+        font-size: 32px;
+    }
+    
+    .hero-text,
+    .hero-subtext {
+        font-size: 14px;
+    }
+    
+    .gemstone-grid {
+        grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+        gap: 20px;
+    }
+    
+    .collections-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .footer-contact {
+        grid-template-columns: 1fr;
+    }
+    
+    .cart-sidebar {
+        width: 100%;
+        right: -100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-section {
+        padding: 40px 0;
+    }
+    
+    .hero-section h1 {
+        font-size: 24px;
+    }
+    
+    .section-heading {
+        font-size: 24px;
+    }
+    
+    .gemstone-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .media-logos {
+        gap: 20px;
+    }
+    
+    .certifications {
+        gap: 30px;
+    }
+}

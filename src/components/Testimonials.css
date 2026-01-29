@@ -1,0 +1,104 @@
+.testimonials-section {
+  padding: 100px 0;
+  background: var(--white);
+  text-align: center;
+}
+
+.subsection-heading {
+  font-size: 24px;
+  font-weight: 300;
+  margin: 20px 0 60px;
+  color: var(--light-text);
+  font-style: italic;
+  font-family: 'Georgia', serif;
+}
+
+.media-logos {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+  margin-bottom: 80px;
+  padding: 40px 0;
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.media-logo {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-color);
+  opacity: 0.7;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+.media-logo:hover {
+  opacity: 1;
+  background: var(--light-bg);
+}
+
+.certifications {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  flex-wrap: wrap;
+  margin-top: 60px;
+}
+
+.cert-item {
+  text-align: center;
+  padding: 30px;
+  background: var(--light-bg);
+  border-radius: 12px;
+  min-width: 200px;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow);
+}
+
+.cert-item:hover {
+  box-shadow: var(--shadow-lg);
+  background: var(--white);
+}
+
+.cert-item h4 {
+  font-size: 42px;
+  font-weight: 300;
+  margin-bottom: 10px;
+  color: var(--primary-color);
+  font-family: 'Georgia', serif;
+}
+
+.cert-item p {
+  font-size: 12px;
+  color: var(--light-text);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .media-logos {
+    gap: 30px;
+    padding: 30px 0;
+  }
+  
+  .media-logo {
+    font-size: 16px;
+  }
+  
+  .certifications {
+    gap: 30px;
+  }
+  
+  .cert-item {
+    min-width: 150px;
+    padding: 20px;
+  }
+  
+  .cert-item h4 {
+    font-size: 32px;
+  }
+}

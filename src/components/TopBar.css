@@ -1,0 +1,119 @@
+.top-bar {
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  color: var(--white);
+  padding: 12px 0;
+  font-size: 12px;
+  position: relative;
+  z-index: 100;
+}
+
+.top-bar::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--secondary-color), transparent);
+}
+
+.top-bar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.top-bar-left {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.top-bar-left span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.3s ease;
+}
+
+.top-bar-left span:hover {
+  color: var(--secondary-color);
+}
+
+.top-bar-left i {
+  color: var(--secondary-color);
+}
+
+.top-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.user-menu {
+  display: flex;
+  gap: 15px;
+  color: var(--white);
+  text-decoration: none;
+}
+
+.user-menu span {
+  cursor: pointer;
+  transition: color 0.3s ease;
+  font-size: 12px;
+}
+
+.user-menu span:hover {
+  color: var(--secondary-color);
+}
+
+.cart-icon {
+  color: var(--white);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  padding: 5px 10px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.cart-icon:hover {
+  background: rgba(212, 175, 55, 0.2);
+  transform: scale(1.05);
+}
+
+.cart-count {
+  background: var(--gradient-gold);
+  color: var(--primary-color);
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: bold;
+  box-shadow: 0 2px 8px rgba(212, 175, 55, 0.4);
+}
+
+@media (max-width: 768px) {
+  .top-bar-left {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+  
+  .top-bar .container {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .top-bar-right {
+    width: 100%;
+    justify-content: center;
+  }
+}
